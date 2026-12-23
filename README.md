@@ -1,4 +1,4 @@
-# Sonic 🤖
+# Sonic 
 
 A fun and techy Slack bot built with Node.js and Slack Bolt.
 
